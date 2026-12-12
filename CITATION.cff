@@ -14,8 +14,8 @@ authors:
     affiliation: "Universidad de La Sabana"
 version: 1.0.0
 date-released: 2026-10-18
-url: "https://github.com/leonarsomo/flores-proyecto-integrador"
-repository-code: "https://github.com/leonarsomo/flores-proyecto-integrador"
+url: "https://github.com/leonar-socarras/flores-proyecto-integrador"
+repository-code: "https://github.com/leonar-socarras/flores-proyecto-integrador"
 license: MIT
 abstract: "Proyecto integrador del curso Técnicas Avanzadas de Modelado en IA (Maestría en Inteligencia Artificial, Universidad de La Sabana, MIA 2026-5). Clasifica cinco flores de tf_flowers con transferencia desde DINOv2 ViT-S/14, partición agrupada por autor de Flickr, ajuste fino de los bloques finales, calibración por temperatura y abstención a precisión fija. Incluye hoja de datos y ficha del modelo."
 keywords:

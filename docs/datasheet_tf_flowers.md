@@ -2,7 +2,7 @@
 
 Formato: Gebru et al. (2021), siete secciones. El equipo es consumidor del conjunto, no su creador. Cuando un dato no consta en la documentación de origen se escribe "desconocido para el equipo consumidor"; los autores del formato recomiendan responder el mayor número posible de preguntas "rather than skipping" (Gebru et al., 2021, sección 3), de modo que la ausencia de información quede documentada y no oculta.
 
-Autores de la hoja: Leonar Socarrás Molina, PhD, y John Jairo Serrano Cifuentes, Esp. Fecha: 18 de octubre de 2026. Versión de la capa derivada: v1.0, congelada en el tag `v1.0.0` del repositorio (https://github.com/leonarsomo/flores-proyecto-integrador).
+Autores de la hoja: Leonar Socarrás Molina, PhD, y John Jairo Serrano Cifuentes, Esp. Fecha: 18 de octubre de 2026. Versión de la capa derivada: v1.0, congelada en el tag `v1.0.0` del repositorio (https://github.com/leonar-socarras/flores-proyecto-integrador).
 
 ## 1. Motivación
 
@@ -81,7 +81,7 @@ Los datos crudos no se modifican. Todo lo derivado se reconstruye con `scripts/`
 ## 6. Distribución
 
 - Qué se distribuye: el repositorio no redistribuye imágenes. Publica código, inventario, grupos, lista de identificadores por partición, exclusiones y el `LICENSE.txt` original, y remite a la URL de descarga oficial con su SHA-256.
-- Cómo y cuándo: por GitHub, en https://github.com/leonarsomo/flores-proyecto-integrador; la versión v1.0.0 de la capa derivada se fecha el 18 de octubre de 2026 y se liga al release del mismo nombre.
+- Cómo y cuándo: por GitHub, en https://github.com/leonar-socarras/flores-proyecto-integrador; la versión v1.0.0 de la capa derivada se fecha el 18 de octubre de 2026 y se liga al release del mismo nombre.
 - DOI: la capa derivada no tiene DOI asignado a la fecha de esta hoja.
 - Licencias: cada foto conserva su licencia CC-BY 2.0 de origen, que exige atribución por imagen (autor y URL según `LICENSE.txt`). La capa derivada del equipo (código, inventario, grupos, partición y documentación) se distribuye bajo licencia MIT; esa licencia no se extiende a las imágenes. Los pesos base de DINOv2 que usa el modelo tienen licencia Apache 2.0.
 - Restricciones de terceros: la obligación de atribución de CC-BY 2.0. Cualquier figura con fotos del conjunto debe citar al autor de Flickr.

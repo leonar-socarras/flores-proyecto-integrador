@@ -11,7 +11,7 @@ Estructura de Mitchell et al. (2019), nueve secciones. Sustituye al borrador `do
 - **Postprocesamiento:** escalado de temperatura (T = 1,158; Guo et al., 2017) y umbral de abstención sobre la probabilidad máxima calibrada (u = 0,730), ambos fijados en validación para una precisión de 99 % en las fotos aceptadas.
 - **Artefactos:** `modelos/finalista.pt` (pesos de la cola en float16, 14,2 MB, SHA-256 0f55c4596dcc68c5f0eb5fb23c3649dff4ac12b05d9ae1a8e6d4b40ecf2c3d1e) y `modelos/finalista.json` (bloque de corte, bloques ajustados, temperatura, umbral, criterio de selección y hash). El resto del transformador se descarga de Hugging Face mediante timm.
 - **Licencias:** código y pesos ajustados bajo MIT (archivo `LICENSE`); los pesos base de DINOv2 conservan su licencia Apache 2.0 y sus avisos; fotos bajo CC-BY 2.0 por imagen.
-- **Cómo citar:** ver `CITATION.cff` en la raíz del repositorio. **Contacto:** leonarsomo@unisabana.edu.co, johnseci@unisabana.edu.co o issues en https://github.com/leonarsomo/flores-proyecto-integrador.
+- **Cómo citar:** ver `CITATION.cff` en la raíz del repositorio. **Contacto:** leonarsomo@unisabana.edu.co, johnseci@unisabana.edu.co o issues en https://github.com/leonar-socarras/flores-proyecto-integrador.
 
 ## 2. Uso previsto
 
